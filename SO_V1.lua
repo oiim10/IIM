@@ -3420,6 +3420,7 @@ MXC = gg.choice({
 "☸️ • REGATTA TOKEN",
 "⚓ • FROZEN FORTUNE | DRAGON NEST TOKEN ", 
 "🔴 • BLOOMING AND BUZZZING | TRAIN JOURNEY TOKEN",
+"🎲 • FOUR ELEMENT | FOUR ELEMENT TOKEN",
 "🔙 • RETURN"
     }, nil,
 [==[
@@ -3433,7 +3434,8 @@ MXC = gg.choice({
     if MAC == 2 then hack("lv11") end
     if MAC == 3 then hack("lm9") end
     if MAC == 4 then hack("lm10") end
-    if MAC == 5 then Menu_Option(2) end
+	if MAC == 5 then hack("lm11") end
+    if MAC == 6 then Menu_Option(2) end
     
 	  elseif menu_tipo == 16 then
 	    MAC = gg.choice({
@@ -32084,6 +32086,17 @@ setdAhI()
     add_to_1 = "61725422h" 
 	setdAhI()
 	
+elseif option == "lm11" then   -----;;;;;
+    add_to_7 = 0
+    add_to_8 = int1[1]
+    add_to_6 = "00000000"
+    add_to_5 = "1936614763"
+    add_to_4 = "1867800435"
+    add_to_3 = "1953391981"
+    add_to_2 = "1701594482"
+    add_to_1 = "1970226726" 
+	setdAhI()
+
 ---- VANTAGEM HACK
   elseif option == "Perks_1" then
     add_to_7 = 0
